@@ -15,11 +15,12 @@ export const metadata: Metadata = {
         template: "%s | Hari Teja Patnala",
     },
     description:
-        "SDE, ML Engineer & AI Architect - 900+ LeetCode problems, Oracle Cloud certified. Building intelligent systems at the intersection of algorithms, ML, and high-performance web engineering.",
+        "SDE, ML Engineer & AI Architect - LeetCode Knight with 1,000+ problems solved, Flipkart GRID 8.0 National Semi-Finalist, and Oracle Cloud certified. Building intelligent systems across algorithms, ML, and high-performance web engineering.",
     keywords: [
         'Algorithm Engineer', 'AI Architect', 'Full Stack Developer',
-        'Machine Learning', 'React', 'Next.js', 'LeetCode', 'Oracle Cloud',
-        'Hari Teja Patnala', 'Portfolio', 'Data Science'
+        'Machine Learning', 'React', 'Next.js', 'Java', 'SQL', 'LeetCode Knight',
+        'Flipkart GRID 8.0', 'Oracle Cloud', 'Apache Spark', 'Data Science',
+        'Hari Teja Patnala', 'Portfolio'
     ],
     authors: [{ name: 'Hari Teja Patnala' }],
     creator: 'Hari Teja Patnala',
@@ -29,14 +30,14 @@ export const metadata: Metadata = {
         url: BASE_URL,
         title: 'Hari Teja Patnala | SDE, ML Engineer, AI Architect',
         description:
-            'SDE, ML Engineer & AI Architect - 900+ LeetCode problems, Oracle Cloud certified. Building intelligent systems at the intersection of algorithms, ML, and modern web engineering.',
+            'LeetCode Knight with 1,000+ problems solved, Flipkart GRID 8.0 National Semi-Finalist, and Oracle Cloud certified. Building intelligent systems across algorithms, ML, and modern web engineering.',
         siteName: 'Hari Teja Patnala Portfolio',
     },
     twitter: {
         card: 'summary_large_image',
         title: 'Hari Teja Patnala | SDE, ML Engineer, AI Architect',
         description:
-            'SDE, ML Engineer & AI Architect - 900+ LeetCode problems, Oracle Cloud certified.',
+            'SDE, ML Engineer & AI Architect - LeetCode Knight, 1,000+ problems solved, Flipkart GRID 8.0 National Semi-Finalist, and Oracle Cloud certified.',
         creator: '@hariteja01',
     },
     robots: {
@@ -51,7 +52,7 @@ const jsonLd = {
     '@type': 'Person',
     name: 'Hari Teja Patnala',
     jobTitle: 'SDE, ML Engineer & AI Architect',
-    description: 'SDE, ML Engineer & AI Architect - 900+ LeetCode problems, Oracle Cloud certified.',
+    description: 'SDE, ML Engineer & AI Architect - LeetCode Knight, 1,000+ problems solved, Flipkart GRID 8.0 National Semi-Finalist, and Oracle Cloud certified.',
     url: BASE_URL,
     sameAs: [
         'https://linkedin.com/in/hari-teja-patnala',

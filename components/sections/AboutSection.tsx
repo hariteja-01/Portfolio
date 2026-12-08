@@ -14,15 +14,19 @@ export default function AboutSection() {
 
     const terminalContent = `> whoami
 
-I'm a pre-final year CSE undergrad at Lovely Professional University with a 9.18 CGPA and an obsession for clean, efficient code.
+I'm a pre-final year CSE undergrad at Lovely Professional University with a 9.28 CGPA and an obsession for clean, efficient code.
 
 > skills --top
 
-900+ problems solved on LeetCode - not for the streak, but because understanding algorithms at a deep level is my idea of fun.
+LeetCode Knight: 1,994 contest rating, top 2.76% globally across 17 contests, and 1,000+ problems solved in C++, SQL, and Python.
+
+> achievements --featured
+
+Flipkart GRID 8.0 National Semi-Finalist (Sep 2026).
 
 > certifications --list
 
-Dual Oracle Cloud certified (Data Science + Developer Professional). IBM & Microsoft certified in AI & GenAI. NPTEL certified in Social Networks (IIT Madras).
+Dual Oracle Cloud certified (Data Science + Developer Professional). IBM & Microsoft certified in AI & GenAI. NPTEL certified in Social Networks (IIT Madras), and freeCodeCamp certified in Responsive Web Design.
 
 > interests
 
