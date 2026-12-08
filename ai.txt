@@ -197,7 +197,8 @@ mutually exclusive "view states", animated with Framer Motion's AnimatePresence:
         - Gradient underline bar (cyan → violet → orange) scales in
         - Tagline: "Algorithm Engineer & Full-Stack Developer"
         - Description paragraph with color-highlighted keywords:
-          "800+ LeetCode" (cyan), "Oracle Cloud certified" (violet),
+          "LeetCode Knight, 1,000+ problems solved" (cyan),
+          "Flipkart GRID 8.0 National Semi-Finalist" (violet),
           "algorithms, ML" (orange)
         - Two CTA buttons:
           • "Explore My Work" — gradient filled, rounded pill with glow shadow
@@ -246,14 +247,16 @@ mutually exclusive "view states", animated with Framer Motion's AnimatePresence:
     Purpose   : Showcases stats, education, achievements, and certifications.
     Features  :
       - AnimatedCounter component: numbers that count up when scrolled into
-        view (e.g., 900+ → counts from 0 to 900, 9.28 CGPA, 4 certifications)
+        view (e.g., 1,000+ → counts from 0 to 1,000, 9.28 CGPA, 6 certifications)
       - GlassmorphicCard containers for each stat block
-      - Education info: LPU, B.Tech CSE, CGPA 9.28/10, expected Jul 2027
-      - Achievements marquee/ticker: "900+ LeetCode Problems", "IMO State
-        Rank 1", "Oracle OCI Certified", "MumbaiHacks 2025 Finalist",
+      - Education info: LPU, B.Tech CSE, CGPA 9.28/10.0, expected Jul 2027
+      - Achievements marquee/ticker: "LeetCode Knight (1,000+ Problems)",
+        "Flipkart GRID 8.0 National Semi-Finalist", "IMO State Rank 1",
+        "Oracle OCI Certified", "MumbaiHacks 2025 Finalist (Grand Qualifier)",
         "9.28 CGPA", "NPTEL IIT Madras Certified" — scrolls horizontally
       - Certifications grid: Oracle OCI Data Science/Developer Professional,
-        IBM Coursera Python for Data Science & AI, Microsoft GenAI Essentials
+        IBM Coursera Python for Data Science, AI & Development, NPTEL Social
+        Networks, Microsoft GenAI Essentials, freeCodeCamp Responsive Web Design
       - Section fades in with Framer Motion viewport detection
 
 5.9 GlassmorphicCard
@@ -587,9 +590,9 @@ mutually exclusive "view states", animated with Framer Motion's AnimatePresence:
 --------------------------------------------------------------------------------
 
   Title      : "Hari Teja Patnala | Algorithm Engineer & Full-Stack Developer"
-  Description: "Interactive 3D portfolio — 800+ LeetCode problems, Oracle
-                Cloud certified, building at the intersection of algorithms,
-                AI, and web engineering."
+  Description: "Interactive portfolio — LeetCode Knight with 1,000+ problems
+                solved and Flipkart GRID 8.0 National Semi-Finalist, building at
+                the intersection of algorithms, AI, and web engineering."
   Language   : English (lang="en")
   Semantic HTML: Proper section, nav, footer, heading hierarchy
   Font optimization: next/font for Inter with Latin subset preloading
@@ -674,22 +677,26 @@ mutually exclusive "view states", animated with Framer Motion's AnimatePresence:
   GitHub       : https://github.com/hariteja-01
   LeetCode     : https://leetcode.com/u/hariteja01
   University   : Lovely Professional University
-  Degree       : B.Tech CSE | CGPA: 9.28/10
+  Degree       : B.Tech CSE | CGPA: 9.28/10.0
   Graduation   : Expected Jul 2027
 
   Achievements :
-    • 900+ LeetCode Problems
+    • LeetCode Knight: 1,000+ problems, top 2.76% globally, 1,994 rating
+      across 17 contests
+    • Flipkart GRID 8.0 National Semi-Finalist (Sep 2026)
     • IMO State Rank 1
     • Oracle OCI Certified
-    • MumbaiHacks 2025 Finalist
+    • MumbaiHacks 2025 Finalist (Grand Qualifier)
     • 9.28 CGPA
     • NPTEL IIT Madras Certified
 
   Certifications:
     • OCI Data Science Professional (Oracle, Nov 2025)
     • OCI Developer Professional (Oracle, Oct 2025)
-    • Python for Data Science & AI (IBM Coursera, Oct 2025)
+    • Python for Data Science, AI & Development (IBM Coursera, Oct 2025)
+    • Social Networks (NPTEL, May 2025)
     • Generative AI Essentials (Microsoft & LinkedIn, Jul 2024)
+    • Responsive Web Design Developer Certification (freeCodeCamp, Nov 2023)
 
 
 ================================================================================

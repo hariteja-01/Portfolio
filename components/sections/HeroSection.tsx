@@ -248,13 +248,13 @@ export default function HeroSection() {
                         >
                             I solve hard problems with elegant code.{' '}
                             <span className="font-medium" style={{ color: '#00F0FF' }}>
-                                900+ LeetCode
+                                LeetCode Knight
                             </span>{' '}
-                            problems solved.{' '}
+                            with 1,000+ problems solved.{' '}
                             <span className="font-medium" style={{ color: '#8B5CF6' }}>
-                                Oracle Cloud certified
-                            </span>
-                            . Building intelligent systems at the intersection of{' '}
+                                Flipkart GRID 8.0 National Semi-Finalist
+                            </span>{' '}
+                            and Oracle Cloud certified. Building intelligent systems at the intersection of{' '}
                             <span className="font-medium" style={{ color: '#FF6B35' }}>
                                 algorithms, ML
                             </span>

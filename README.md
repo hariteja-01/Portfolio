@@ -10,7 +10,7 @@
 
 **Algorithm Systems Engineer & AI Architect**
 
-*900+ LeetCode Problems • Oracle OCI Certified • IMO State Rank 1*
+*LeetCode Knight • 1,000+ Problems • Flipkart GRID 8.0 National Semi-Finalist • Oracle OCI Certified • IMO State Rank 1*
 
 [Live Demo](https://hariteja.dev) • [LinkedIn](https://linkedin.com/in/hari-teja-patnala) • [GitHub](https://github.com/hariteja-01)
 

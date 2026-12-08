@@ -7,19 +7,23 @@ Use this file to generate a premium 10-12 slide presentation directly from my re
 - Name: Hari Teja Patnala
 - Tagline: SDE | ML Engineer | AI Architect
 - University: Lovely Professional University
-- Degree: B.Tech CSE | CGPA: 9.28/10
+- Degree: B.Tech CSE | CGPA: 9.28/10.0
 - Graduation: Expected Jul 2027
+- Technical skills: C++, Python, TypeScript, Java, JavaScript, SQL; React, Tailwind CSS, HTML5/CSS3, Scikit-learn, Pandas, NumPy, Streamlit; PostgreSQL/Supabase, MySQL, Apache Spark, Hadoop, Hive, HBase, Cassandra; Oracle OCI, Linux (Ubuntu/RHEL 9.8), Vercel, Render, Git/GitHub, VS Code, Power BI, Tableau; DSA, OOP, OS, DBMS, Computer Networks, Software Engineering
 - Core achievements:
-  - 900+ LeetCode Problems
+  - LeetCode Knight: 1,000+ problems, top 2.76% globally, 1,994 rating across 17 contests
+  - Flipkart GRID 8.0 National Semi-Finalist
   - IMO State Rank 1
   - Oracle OCI Certified
-  - MumbaiHacks 2025 Finalist
+  - MumbaiHacks 2025 Finalist (Grand Qualifier)
   - NPTEL IIT Madras Certified
 - Certifications:
   - OCI Data Science Professional (Oracle, Nov 2025)
   - OCI Developer Professional (Oracle, Oct 2025)
-  - Python for Data Science and AI (IBM Coursera, Oct 2025)
+  - Python for Data Science, AI & Development (IBM Coursera, Oct 2025)
+  - Social Networks (NPTEL, IIT Madras, May 2025)
   - Generative AI Essentials (Microsoft and LinkedIn, Jul 2024)
+  - Responsive Web Design Developer Certification (freeCodeCamp, Nov 2023)
 - Portfolio projects:
   - AlgoQuest (React.js, TypeScript, Tailwind CSS, HTML5)
     - Impact: 40% learning boost, 15+ algorithms, 3 code languages
@@ -79,14 +83,17 @@ My verified portfolio data (single source of truth):
 - Name: Hari Teja Patnala
 - Tagline: SDE | ML Engineer | AI Architect
 - University: Lovely Professional University
-- Degree: B.Tech CSE | CGPA: 9.28/10
+- Degree: B.Tech CSE | CGPA: 9.28/10.0
 - Graduation: Expected Jul 2027
-- Achievements: 900+ LeetCode, IMO State Rank 1, Oracle OCI Certified, MumbaiHacks 2025 Finalist, NPTEL IIT Madras Certified
+- Skills: C++, Python, TypeScript, Java, JavaScript, SQL; React, Tailwind CSS, HTML5/CSS3, Scikit-learn, Pandas, NumPy, Streamlit; PostgreSQL/Supabase, MySQL, Apache Spark, Hadoop, Hive, HBase, Cassandra; Oracle OCI, Linux (Ubuntu/RHEL 9.8), Vercel, Render, Git/GitHub, VS Code, Power BI, Tableau; DSA, OOP, OS, DBMS, Computer Networks, Software Engineering
+- Achievements: LeetCode Knight (1,000+ problems, top 2.76% globally, rating 1,994 across 17 contests), Flipkart GRID 8.0 National Semi-Finalist, IMO State Rank 1, Oracle OCI Certified, MumbaiHacks 2025 Finalist (Grand Qualifier), NPTEL IIT Madras Certified
 - Certifications:
   - OCI Data Science Professional (Oracle, Nov 2025)
   - OCI Developer Professional (Oracle, Oct 2025)
-  - Python for Data Science and AI (IBM Coursera, Oct 2025)
+  - Python for Data Science, AI & Development (IBM Coursera, Oct 2025)
+  - Social Networks (NPTEL, IIT Madras, May 2025)
   - Generative AI Essentials (Microsoft and LinkedIn, Jul 2024)
+  - Responsive Web Design Developer Certification (freeCodeCamp, Nov 2023)
 - Project 1: AlgoQuest
   - Tech: React.js, TypeScript, Tailwind CSS, HTML5
   - Metrics: 40% learning boost, 15+ algorithms, 3 code languages
@@ -163,13 +170,14 @@ Presenter profile:
 - Hari Teja Patnala
 - SDE | ML Engineer | AI Architect
 - B.Tech CSE, Lovely Professional University
-- CGPA 9.28/10, Expected Jul 2027
+- CGPA 9.28/10.0, Expected Jul 2027
 
 Achievements:
-- 900+ LeetCode problems
+- LeetCode Knight: 1,000+ problems solved, top 2.76% globally (1,994 rating across 17 contests)
+- Flipkart GRID 8.0 National Semi-Finalist
 - IMO State Rank 1
 - Oracle OCI certifications
-- MumbaiHacks 2025 Finalist
+- MumbaiHacks 2025 Finalist (Grand Qualifier)
 - NPTEL IIT Madras certified
 
 Projects:

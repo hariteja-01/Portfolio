@@ -37,19 +37,34 @@ const fallbackSkills: OrbitingSkillItem[] = [
 
 const skillCategories = [
     {
-        title: "Frontend Engineering",
-        items: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
+        title: "Programming Languages",
+        items: ["C++", "Python", "TypeScript", "Java", "JavaScript", "SQL"],
         color: "#00F0FF",
     },
     {
-        title: "AI, ML & Data",
-        items: ["Machine Learning", "Data Science", "Python", "Generative AI"],
+        title: "Frameworks & Application Development",
+        items: ["React.js", "Next.js", "Tailwind CSS", "HTML5/CSS3", "Node.js", "Streamlit"],
+        color: "#FF6B35",
+    },
+    {
+        title: "AI, ML & Analytics",
+        items: ["Machine Learning", "Data Science", "Scikit-learn", "Pandas", "NumPy", "Generative AI", "Power BI", "Tableau"],
         color: "#8B5CF6",
     },
     {
-        title: "Systems & Problem Solving",
-        items: ["Algorithms & DSA", "Node.js", "Cloud (Oracle OCI)", "C++"],
+        title: "Databases & Big Data",
+        items: ["PostgreSQL (Supabase)", "MySQL", "Apache Spark", "Hadoop", "Hive", "HBase", "Cassandra"],
+        color: "#00F0FF",
+    },
+    {
+        title: "Cloud, Tools & Platforms",
+        items: ["Oracle Cloud Infrastructure (OCI)", "Git/GitHub", "Linux (Ubuntu/RHEL 9.8)", "Vercel", "Render", "VS Code"],
         color: "#FF6B35",
+    },
+    {
+        title: "Computer Science Fundamentals",
+        items: ["Algorithms & DSA", "OOP", "Operating Systems", "DBMS", "Computer Networks", "Software Engineering"],
+        color: "#8B5CF6",
     },
     {
         title: "Soft Skills",
@@ -89,7 +104,7 @@ export default function SkillsSection() {
                         Skills
                     </h2>
                     <p className="mt-3 max-w-2xl text-base" style={{ color: "var(--text-secondary)", lineHeight: 1.7 }}>
-                        This section highlights my practical stack across frontend systems, AI/ML engineering, and cloud-backed product development.
+                        This section highlights my skills across software development, AI/ML and analytics, data platforms, cloud tools, and computer science fundamentals.
                     </p>
                 </motion.div>
 

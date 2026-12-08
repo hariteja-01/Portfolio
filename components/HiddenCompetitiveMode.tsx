@@ -106,7 +106,7 @@ export default function HiddenCompetitiveMode() {
                         className="absolute top-20 right-8 font-mono text-xs"
                         style={{ color: '#8B5CF6', letterSpacing: '0.1em' }}
                     >
-                        LeetCode: 900+ 🔥
+                        LeetCode Knight: 1,000+ 🔥
                     </motion.div>
 
                     {/* Floating algorithm symbols */}

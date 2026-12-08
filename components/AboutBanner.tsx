@@ -5,8 +5,8 @@ import { profile } from '@/data/portfolio';
 
 const infoCards = [
     { big: '9.28', label: 'CGPA' },
-    { big: '900+', label: 'LeetCode' },
-    { big: '4', label: 'Certifications' },
+    { big: '1,000+', label: 'LeetCode' },
+    { big: String(profile.certifications.length), label: 'Certifications' },
     { big: '#1', label: 'State Rank (IMO)' },
 ];
 
