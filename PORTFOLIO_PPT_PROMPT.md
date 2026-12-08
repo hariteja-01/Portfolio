@@ -7,7 +7,7 @@ Use this file to generate a premium 10-12 slide presentation directly from my re
 - Name: Hari Teja Patnala
 - Tagline: SDE | ML Engineer | AI Architect
 - University: Lovely Professional University
-- Degree: B.Tech CSE | CGPA: 9.18/10
+- Degree: B.Tech CSE | CGPA: 9.28/10
 - Graduation: Expected Jul 2027
 - Core achievements:
   - 900+ LeetCode Problems
@@ -79,7 +79,7 @@ My verified portfolio data (single source of truth):
 - Name: Hari Teja Patnala
 - Tagline: SDE | ML Engineer | AI Architect
 - University: Lovely Professional University
-- Degree: B.Tech CSE | CGPA: 9.18/10
+- Degree: B.Tech CSE | CGPA: 9.28/10
 - Graduation: Expected Jul 2027
 - Achievements: 900+ LeetCode, IMO State Rank 1, Oracle OCI Certified, MumbaiHacks 2025 Finalist, NPTEL IIT Madras Certified
 - Certifications:
@@ -163,7 +163,7 @@ Presenter profile:
 - Hari Teja Patnala
 - SDE | ML Engineer | AI Architect
 - B.Tech CSE, Lovely Professional University
-- CGPA 9.18/10, Expected Jul 2027
+- CGPA 9.28/10, Expected Jul 2027
 
 Achievements:
 - 900+ LeetCode problems

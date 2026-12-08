@@ -246,12 +246,12 @@ mutually exclusive "view states", animated with Framer Motion's AnimatePresence:
     Purpose   : Showcases stats, education, achievements, and certifications.
     Features  :
       - AnimatedCounter component: numbers that count up when scrolled into
-        view (e.g., 900+ → counts from 0 to 900, 9.18 CGPA, 4 certifications)
+        view (e.g., 900+ → counts from 0 to 900, 9.28 CGPA, 4 certifications)
       - GlassmorphicCard containers for each stat block
-      - Education info: LPU, B.Tech CSE, CGPA 9.18/10, expected Jul 2027
+      - Education info: LPU, B.Tech CSE, CGPA 9.28/10, expected Jul 2027
       - Achievements marquee/ticker: "900+ LeetCode Problems", "IMO State
         Rank 1", "Oracle OCI Certified", "MumbaiHacks 2025 Finalist",
-        "9.18 CGPA", "NPTEL IIT Madras Certified" — scrolls horizontally
+        "9.28 CGPA", "NPTEL IIT Madras Certified" — scrolls horizontally
       - Certifications grid: Oracle OCI Data Science/Developer Professional,
         IBM Coursera Python for Data Science & AI, Microsoft GenAI Essentials
       - Section fades in with Framer Motion viewport detection
@@ -674,7 +674,7 @@ mutually exclusive "view states", animated with Framer Motion's AnimatePresence:
   GitHub       : https://github.com/hariteja-01
   LeetCode     : https://leetcode.com/u/hariteja01
   University   : Lovely Professional University
-  Degree       : B.Tech CSE | CGPA: 9.18/10
+  Degree       : B.Tech CSE | CGPA: 9.28/10
   Graduation   : Expected Jul 2027
 
   Achievements :
@@ -682,7 +682,7 @@ mutually exclusive "view states", animated with Framer Motion's AnimatePresence:
     • IMO State Rank 1
     • Oracle OCI Certified
     • MumbaiHacks 2025 Finalist
-    • 9.18 CGPA
+    • 9.28 CGPA
     • NPTEL IIT Madras Certified
 
   Certifications:

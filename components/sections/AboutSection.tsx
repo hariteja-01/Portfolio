@@ -14,7 +14,7 @@ export default function AboutSection() {
 
     const terminalContent = `> whoami
 
-I'm a pre-final year CSE undergrad at Lovely Professional University with a 9.18 CGPA and an obsession for clean, efficient code.
+I'm a pre-final year CSE undergrad at Lovely Professional University with a 9.28 CGPA and an obsession for clean, efficient code.
 
 > skills --top
 

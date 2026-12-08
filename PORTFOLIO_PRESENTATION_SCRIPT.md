@@ -22,7 +22,7 @@ The landing section is intentionally clean and dynamic, with role-based transiti
 
 ## 3) About + Skills + Impact + Engineering Philosophy (40 to 50 seconds)
 
-In the About section, I have highlighted my current academic and problem-solving profile: 9.18 CGPA and 900 plus LeetCode problems solved.
+In the About section, I have highlighted my current academic and problem-solving profile: 9.28 CGPA and 900 plus LeetCode problems solved.
 
 The Skills section groups my stack across frontend engineering, AI and ML, and systems-oriented development, including React, TypeScript, Next.js, Python, cloud, and DSA.
 
@@ -64,7 +64,7 @@ Good afternoon, ma'am and everyone. I am Hari Teja Patnala, a pre-final year B.T
 
 My portfolio is structured in a recruiter-friendly flow: home identity, about and skills, impact metrics, engineering philosophy, project deep dives, certifications, and contact.
 
-I currently hold a 9.18 CGPA, solved 900 plus LeetCode problems, and completed certifications from Oracle, IBM, and Microsoft and LinkedIn.
+I currently hold a 9.28 CGPA, solved 900 plus LeetCode problems, and completed certifications from Oracle, IBM, and Microsoft and LinkedIn.
 
 My projects are outcomes-driven: AlgoQuest shows 40 percent learning efficiency boost, AI Game Tester analyzes 700 plus game cases with sub-2-second response, and my Real Estate ML system achieves 92 percent accuracy on 80K plus records across 20 years.
 
@@ -94,7 +94,7 @@ Thank you.
 ## C) Voice and Pace
 
 - First line slow and clear.
-- Use a small pause after each metric (for example, "9.18 CGPA" pause, "900 plus LeetCode" pause, "92 percent accuracy" pause).
+- Use a small pause after each metric (for example, "9.28 CGPA" pause, "900 plus LeetCode" pause, "92 percent accuracy" pause).
 - Keep speed moderate, not fast.
 - End each section with a lower, confident tone.
 
