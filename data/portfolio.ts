@@ -111,7 +111,7 @@ export const profile = {
     github: "https://github.com/hariteja-01",
     leetcode: "https://leetcode.com/u/hariteja01",
     university: "Lovely Professional University",
-    degree: "B.Tech CSE | CGPA: 9.28/10.0",
+    degree: "B.Tech CSE | CGPA: 9.34/10.0",
     graduation: "Expected Jul '27",
     achievements: [
         "LeetCode Knight | 1,000+ Problems",
@@ -119,7 +119,7 @@ export const profile = {
         "IMO State Rank 1",
         "Oracle OCI Certified",
         "MumbaiHacks 2025 Finalist (Grand Qualifier)",
-        "9.28 CGPA",
+        "9.34 CGPA",
         "NPTEL IIT Madras Certified",
     ],
     certifications: [
@@ -171,7 +171,7 @@ export const profile = {
             institution: "Lovely Professional University",
             location: "Phagwara, Punjab, India",
             qualification: "Bachelor of Technology - Computer Science and Engineering",
-            score: "CGPA: 9.28/10.0",
+            score: "CGPA: 9.34/10.0",
             period: "Aug '23 - Present",
             sortValue: 202308,
         },

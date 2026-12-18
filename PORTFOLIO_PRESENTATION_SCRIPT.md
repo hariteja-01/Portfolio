@@ -22,7 +22,7 @@ The landing section is intentionally clean and dynamic, with role-based transiti
 
 ## 3) About + Skills + Impact + Engineering Philosophy (40 to 50 seconds)
 
-In the About section, I have highlighted my current academic and problem-solving profile: 9.28 CGPA and LeetCode Knight status, with 1,000 plus problems solved, a 1,994 contest rating, and a top 2.76 percent global standing.
+In the About section, I have highlighted my current academic and problem-solving profile: 9.34 CGPA and LeetCode Knight status, with 1,000 plus problems solved, a 1,994 contest rating, and a top 2.76 percent global standing.
 
 The Skills section covers programming languages, frontend frameworks, AI/ML and analytics, databases and big-data platforms, cloud tools, and computer science fundamentals.
 
@@ -64,7 +64,7 @@ Good afternoon, ma'am and everyone. I am Hari Teja Patnala, a pre-final year B.T
 
 My portfolio is structured in a recruiter-friendly flow: home identity, about and skills, impact metrics, engineering philosophy, project deep dives, certifications, and contact.
 
-I currently hold a 9.28 CGPA, am a LeetCode Knight with 1,000 plus problems solved, and am a Flipkart GRID 8.0 National Semi-Finalist. I have also completed certifications from Oracle, IBM, Microsoft and LinkedIn, NPTEL IIT Madras, and freeCodeCamp.
+I currently hold a 9.34 CGPA, am a LeetCode Knight with 1,000 plus problems solved, and am a Flipkart GRID 8.0 National Semi-Finalist. I have also completed certifications from Oracle, IBM, Microsoft and LinkedIn, NPTEL IIT Madras, and freeCodeCamp.
 
 My projects are outcomes-driven: AlgoQuest shows 40 percent learning efficiency boost, AI Game Tester analyzes 700 plus game cases with sub-2-second response, and my Real Estate ML system achieves 92 percent accuracy on 80K plus records across 20 years.
 
@@ -94,7 +94,7 @@ Thank you.
 ## C) Voice and Pace
 
 - First line slow and clear.
-- Use a small pause after each metric (for example, "9.28 CGPA" pause, "1,000 plus LeetCode" pause, "Flipkart GRID 8.0 National Semi-Finalist" pause).
+- Use a small pause after each metric (for example, "9.34 CGPA" pause, "1,000 plus LeetCode" pause, "Flipkart GRID 8.0 National Semi-Finalist" pause).
 - Keep speed moderate, not fast.
 - End each section with a lower, confident tone.
 
